@@ -4,10 +4,10 @@ A ideia surgiu da necessidade de oferecer uma ferramenta prática e acessível p
 
 # Descrição do Sistema
 O MapasODS oferecerá uma interface amigável que permite às instituições realizarem diagnósticos periódicos sobre seus níveis de conformidade com as metas do ODS 6. Entre as funcionalidades previstas, destacam-se:
-    • Aplicação de formulários personalizados para levantamento de dados institucionais relacionados à água potável e saneamento;
-    • Geração gráficos e dashboards com base nos dados coletados;
-    • Apresentação dos dados parametrizados em tela;
-    • Exportação de relatórios para fins de auditoria, planejamento e divulgação de resultados.
+    * Aplicação de formulários personalizados para levantamento de dados institucionais relacionados à água potável e saneamento;
+    * Geração gráficos e dashboards com base nos dados coletados;
+    * Apresentação dos dados parametrizados em tela;
+    * Exportação de relatórios para fins de auditoria, planejamento e divulgação de resultados.
 O sistema visa fornecer uma visão clara e objetiva sobre o desempenho da instituição, auxiliando na definição de metas e estratégias alinhadas à sustentabilidade.
 
 # Impacto Esperado
