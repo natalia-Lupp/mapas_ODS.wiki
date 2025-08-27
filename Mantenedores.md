@@ -15,7 +15,7 @@ Alunos de Sistemas para Internet da UTFPR - campus Guarapuava.
       <a href="https://github.com/SamuelPatrickMeneses"><strong>Samuel Patrick Meneses</strong></a>
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/5e75d4bc-d8e6-4b41-ae84-a186cbc7a4f0" width="150"><br>
+      <img src="https://github.com/user-attachments/assets/5e75d4bc-d8e6-4b41-ae84-a186cbc7a4f0" width="180"><br>
       <a href="https://github.com/pinhaum">Gabriel de Camargo Ramos Eurich </a>
     </td>
   </tr>
