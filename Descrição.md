@@ -1,7 +1,9 @@
 ## Tema do Sistema 
 
 O MapasODS é uma aplicação web voltada para instituições que desejam mensurar e acompanhar seu desempenho em relação às metas de sustentabilidade propostas pela Agenda 2030 da ONU.
+
 O sistema tem como foco inicial um dos Objetivos de Desenvolvimento Sustentável (ODS): o ODS 6, que trata do acesso à água potável e saneamento. A ideia surgiu da necessidade de oferecer uma ferramenta prática e acessível para diagnosticar lacunas, visualizar avanços e apoiar decisões institucionais em prol da sustentabilidade.
+
 Com o MapasODS, será possível coletar dados, gerar gráficos e analisar os resultados para verificar se a instituição está alinhada com os objetivos definidos para o ODS selecionado.
 
 ## Descrição do Sistema
