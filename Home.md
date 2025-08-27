@@ -19,10 +19,10 @@ Navegue por:
 
 6. 📓 [[Relação 1xN]]
 
-6. 📓 [[Relação NxN]]
+7. 📓 [[Relação NxN]]
 
-6. 📓 [[Upload de Imagem]]
+8. 📓 [[Upload de Imagem]]
 
-6. 📓 [[Requesição Ajax]]
+9. 📓 [[Requesição Ajax]]
 
-10. [[Mantenedores]]
+ 10. [[Mantenedores]]
