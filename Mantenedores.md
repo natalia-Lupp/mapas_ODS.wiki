@@ -12,8 +12,8 @@ Alunos de Sistemas para Internet da UTFPR - campus Guarapuava.
 <table>
   <tr>
     <td align="center">
-      <img ![WhatsApp Image 2025-01-09 at 19 37 45](https://github.com/user-attachments/assets/8378a87e-7288-438e-be38-85e2eecfee37) width="120"><br>
-      <a href="https://github.com/natalia-Lupp">Natalia Rodrigues Lupp</a>
+      <img src="https://github.com/user-attachments/assets/8378a87e-7288-438e-be38-85e2eecfee37" width="150" alt="Natalia Rodrigues Lupp"><br>
+      <a href="https://github.com/natalia-Lupp"><strong>Natalia Rodrigues Lupp</strong></a>
     </td>
     <td align="center">
       <img src="URL_FOTO_SAMUEL" width="120"><br>
