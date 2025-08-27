@@ -9,20 +9,20 @@ Navegue por:
 
 1. 📓 [[Descrição]]
 
-2. 📓 [[Diagrama de Atividades]]
+2. 📊 [[Diagrama de Atividades]]
 
-3. 📓 [[Modelo de Banco de Dados]]
+3. 🛢️ [[Modelo de Banco de Dados]]
 
-4. 📓 [[Autenticação e Área Restrita]]
+4. 🛡️ [[Autenticação e Área Restrita]]
 
-5. 📓 [[CRUD]]
+5. ⚙️ [[CRUD]]
 
-6. 📓 [[Relação 1xN]]
+6. 🔗 [[Relação 1xN]]
 
-7. 📓 [[Relação NxN]]
+7. 🔗🔗 [[Relação NxN]]
 
-8. 📓 [[Upload de Imagem]]
+8. 📤 [[Upload de Imagem]]
 
-9. 📓 [[Requesição Ajax]]
+9. 🌐 [[Requesição Ajax]]
 
-10. 📓 [[Mantenedores]]
+10. 🤝 [[Mantenedores]]
