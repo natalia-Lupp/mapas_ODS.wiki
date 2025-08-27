@@ -1,14 +1,7 @@
 ## Mantenedores
 
-Mantenedores e criadortes do projeto Mapas_ods
-Alunos de Sistemas para Internet da UTFPR campus Guarapuava.
-## Mantenedores
-
 Mantenedores e criadores do projeto **Mapas_ODS**  
 Alunos de Sistemas para Internet da UTFPR - campus Guarapuava.
-
----
-
 
 
 <table>
