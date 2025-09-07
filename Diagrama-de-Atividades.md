@@ -13,7 +13,7 @@ A aplicação **MapasODS** se concentra em três atividades principais:
 Abaixo, você encontrará diagramas de atividades que detalham essas ações. Além disso, há um vídeo explicativo feito pelos desenvolvedores para ajudar a entender melhor os fluxos.
 
 
-### Navegação do usuário e geração de relatorios
+### Navegação do usuário e geração de relatórios
 
 ![Diagrama de atividades Consumidor- consulta e geração de relatorio dados tabela](https://github.com/user-attachments/assets/a9b4d20a-4177-48e8-9fe4-5389babe123e)
 
