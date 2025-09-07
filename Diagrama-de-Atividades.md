@@ -19,17 +19,18 @@ Abaixo, você encontrará diagramas de atividades que detalham essas ações. Al
 
 
 ### Navegação do usuário consumidor e geração de relatórios
+![v0 3 Diagrama de atividades usuario](https://github.com/user-attachments/assets/2cfd9f8e-534c-4d8e-b7e9-dc7b408a8257)
 
-![Diagrama de atividades Consumidor- consulta e geração de relatorio dados tabela](https://github.com/user-attachments/assets/a9b4d20a-4177-48e8-9fe4-5389babe123e)
 
 ---
 
 ## Cadastro de prédios
-![Diagrama de atividades adm criacao de predio](https://github.com/user-attachments/assets/d59ff4a5-0d80-4e3d-a5ef-016e5632b901)
+![Diagrama de atividades adm criacao de predio(1)](https://github.com/user-attachments/assets/2a7bb114-8902-4c2c-a051-eb7e61bbf7c5)
 
 
 ---
 
 ## Registro de consumo
-![Diagrama de atividades adm cadastro de novo consumo de agua](https://github.com/user-attachments/assets/4e4b9bf4-e18f-407c-b49e-1e2ec2912b56)
+![v0 3 Diagrama de atividades adm cadastro de novo consumo de agua ](https://github.com/user-attachments/assets/7145f441-7ee6-4973-a493-1e82013c374e)
+
 
