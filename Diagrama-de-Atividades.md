@@ -2,7 +2,7 @@
 
 A aplicação **MapasODS** se concentra em três atividades principais:
 
-1.  [Navegação do usuário e geração de relatórios](#navegacao-do-usuario-e-geracao-de-relatorios): Como o usuário navega e coleta informações do sistema.
+1.  [Navegação do usuário e geração de relatórios](#navegacao-do-usuário-e-geração-de-relatórios): Como o usuário navega e coleta informações do sistema.
 2.  [Cadastro de prédios](#cadastro-de-prédios): O processo de adicionar um novo prédio à instituição.
 3.  [Registro de consumo](#registro-de-consumo): Como a instituição registra um novo consumo de água.
 
