@@ -15,7 +15,7 @@ Alunos de Sistemas para Internet da UTFPR - campus Guarapuava.
       <a href="https://github.com/natalia-Lupp"><strong>Natalia Rodrigues Lupp</strong></a>
     </td>
      <td align="center">
-      <img src=""><br>
+      <img src="https://github.com/user-attachments/assets/ec4467d4-78f2-4152-889d-3c2383cd96bb" width="150" alt="Samuel Patrick Meneses"><br>
       <a href="https://github.com/SamuelPatrickMeneses"><strong>Samuel Patrick Meneses</strong></a>
     </td>
   </tr>
