@@ -25,5 +25,5 @@ Abaixo, você encontrará diagramas de atividades que detalham essas ações. Al
 ---
 
 ## Registro de consumo
-<img width="1301" height="552" alt="Diagrama de atividades adm cadastro de novo consumo de agua drawio" src="https://github.com/user-attachments/assets/eef06f90-b1b5-43c5-a27f-f6887fbb5641" />
+![Diagrama de atividades adm cadastro de novo consumo de agua](https://github.com/user-attachments/assets/4e4b9bf4-e18f-407c-b49e-1e2ec2912b56)
 
