@@ -2,9 +2,9 @@
 
 A aplicação **MapasODS** se concentra em três atividades principais:
 
-1.  **Navegação do usuário e geração de relatorios**: Como o usuário navega e coleta informações do sistema.
-2.  **Cadastro de prédios**: O processo de adicionar um novo prédio à instituição.
-3.  **Registro de consumo**: Como a instituição registra um novo consumo de água.
+1.  [Navegação do usuário e geração de relatórios](#navegacao-do-usuario-e-geracao-de-relatorios): Como o usuário navega e coleta informações do sistema.
+2.  [Cadastro de prédios](#cadastro-de-predios): O processo de adicionar um novo prédio à instituição.
+3.  [Registro de consumo](#registro-de-consumo): Como a instituição registra um novo consumo de água.
 
 ---
 
@@ -20,7 +20,8 @@ Abaixo, você encontrará diagramas de atividades que detalham essas ações. Al
 ---
 
 ## Cadastro de prédios
-<img width="1161" height="551" alt="Diagrama de atividades adm criacao de predio drawio" src="https://github.com/user-attachments/assets/a47772f2-a5c5-4c26-885f-b1186f0c816b" />
+![Diagrama de atividades adm criacao de predio](https://github.com/user-attachments/assets/d59ff4a5-0d80-4e3d-a5ef-016e5632b901)
+
 
 ---
 
