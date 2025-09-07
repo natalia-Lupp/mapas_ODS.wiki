@@ -1,7 +1,7 @@
 ## Descrição das atividades e diagramas
 
 ## Link para o video:
-[o vídeo estará neste link]()
+para ver o vídeo descrevendo os diagramas [Clique aqui](https://youtu.be/RW2Kp_Ynwkg)
 
 ---
 
