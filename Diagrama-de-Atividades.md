@@ -1,4 +1,4 @@
-# Descrição das atividades e diagramas
+## Descrição das atividades e diagramas
 
 A aplicação **MapasODS** se concentra em três atividades principais:
 
