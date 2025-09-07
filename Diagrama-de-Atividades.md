@@ -1,7 +1,7 @@
 ## Descrição das atividades e diagramas
 
 ## Link para o video:
-[O VIDEO ESTARÁ NESTE LINK]()
+[o vídeo estará neste link]()
 
 ---
 
