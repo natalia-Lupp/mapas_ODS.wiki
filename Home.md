@@ -9,22 +9,22 @@ O objetivo é atender à **Agenda 2030** dos **ODS (Objetivos de Desenvolvimento
 
 ## 📌 Navegue por:
 
-1.📓[[Descrição]]
+1.📓[[Descrição]].md
 
-2.📊[[Diagrama de Atividades]]
+2.📊[[Diagrama de Atividades]].md
 
-3.🛢️[[Modelo de Banco de Dados]]
+3.🛢️[[Modelo de Banco de Dados]].md
 
-4.🛡️[[Autenticação e Área Restrita]]
+4.🛡️[[Autenticação e Área Restrita]].md
 
-5.⚙️[[CRUD]]
+5.⚙️[[CRUD]].md
 
-6.🔗[[Relação 1xN]]
+6.🔗[[Relação 1xN]].md
 
-7.🔗🔗[[Relação NxN]]
+7.🔗🔗[[Relação NxN]].md
 
-8.📤[[Upload de Imagem]]
+8.📤[[Upload de Imagem]].md
 
-9.🌐[[Requisição Ajax]]
+9.🌐[[Requisição Ajax]].md
 
-10.🤝[[Mantenedores]]
+10.🤝[[Mantenedores]].md
