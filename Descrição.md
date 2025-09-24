@@ -29,4 +29,4 @@ O MapasODS oferecerá uma interface amigável que permite às instituições rea
 - Docker e Docker Compose
 - MySQL
 - PHP e PHPUnit
-- Bootstrap e TailWind
+- TailWind
