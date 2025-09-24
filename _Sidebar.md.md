@@ -1,21 +1,25 @@
 # 📌 Navegação
 
-1. [📄 Descrição](./Descrição)
+<p style="font-size:18px">
 
-2. [📊 Diagrama de Atividades](./Diagrama-de-Atividades)
+1. <a href="./Descrição">📄 Descrição</a>
 
-3. [🗄️ Modelo de Banco de Dados](./Modelo-de-Banco-de-Dados)
+2. <a href="./Diagrama-de-Atividades">📊 Diagrama de Atividades</a>
 
-4. [🔑 Autenticação e Área Restrita](./Autenticação-e-Área-Restrita)
+3. <a href="./Modelo-de-Banco-de-Dados">🗄️ Modelo de Banco de Dados</a>
 
-5. [⚙️ CRUD](./CRUD)
+4. <a href="./Autenticação-e-Área-Restrita">🔑 Autenticação e Área Restrita</a>
 
-6. [🔗 Relação 1xN](./Relação-1xN)
+5. <a href="./CRUD">⚙️ CRUD</a>
 
-7. [🔗 Relação NxN](./Relação-NxN)
+6. <a href="./Relação-1xN">🔗 Relação 1xN</a>
 
-8. [🖼️ Upload de Imagem](./Upload-de-Imagem)
+7. <a href="./Relação-NxN">🔗 Relação NxN</a>
 
-9. [🔄 Requisição Ajax](./Requisição-Ajax)
+8. <a href="./Upload-de-Imagem">🖼️ Upload de Imagem</a>
 
-10. [👨‍💻 Mantenedores](./Mantenedores)
+9. <a href="./Requisição-Ajax">🔄 Requisição Ajax</a>
+
+10. <a href="./Mantenedores">👨‍💻 Mantenedores</a>
+
+</p>
