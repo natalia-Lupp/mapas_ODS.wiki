@@ -16,15 +16,27 @@ Essa entrega é a primeira da parte da quarta entrega  do projeto MapasODS com o
 Nesse campo iremos descrever como os campos de usuario e de testes devem ser acessados.
 
 ### Dados de login do administrador
-- [x] E-mail: user1@email.com
-- [x] Senha: SenhaSenha1
+- [x] E-mail: 
+```` 
+user1@email.com
+```` 
+- [x] Senha: 
+```` 
+SenhaSenha1
+```` 
 
-### Dados de login do usuario padrão
-- [x] E-mail: user3@email.com
-- [x] Senha: SenhaSenha3
+### Dados de login do usuário padrão
+- [x] E-mail:  
+```` 
+user3@email.com
+````
+- [x] Senha: 
+````
+SenhaSenha3
+```` 
 
 ### Testes
-Ainda em contrução
+Ainda em construção
 
 ### Informações adicionais
 Para mais informações consulte o arquivo run do repositório, nele consta todos os comando simplificados do projeto.
