@@ -17,11 +17,11 @@ Nesse campo iremos descrever como os campos de usuario e de testes devem ser ace
 
 ### Dados de login do administrador
 - [x] E-mail: user1@email.com
-- [x] Senha: Adm123@
+- [x] Senha: SenhaSenha1
 
 ### Dados de login do usuario padrão
 - [x] E-mail: user3@email.com
-- [x] Senha: Adm123@
+- [x] Senha: SenhaSenha3
 
 ### Testes
 Ainda em contrução
