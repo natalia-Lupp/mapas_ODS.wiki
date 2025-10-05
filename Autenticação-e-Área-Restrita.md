@@ -46,7 +46,16 @@ SenhaSenha3
 ```` 
 
 ### Testes
-Ainda em construção
+Para executar os teste é necessario dar os seguintes passos:
+
+PHPUnit
+````
+./run test
+````
+Testes de Integração:
+````
+ ./run test:browser
+````
 
 ### Informações adicionais
 Para mais informações consulte o arquivo run do repositório, nele consta todos os comando simplificados do projeto.
