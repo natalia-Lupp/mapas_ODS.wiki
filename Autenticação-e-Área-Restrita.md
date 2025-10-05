@@ -16,11 +16,11 @@ Essa entrega é a primeira da parte da quarta entrega  do projeto MapasODS com o
 Nesse campo iremos descrever como os campos de usuario e de testes devem ser acessados.
 
 ### Dados de login do administrador
-- [x] E-mail: professora.pricila@email.com
+- [x] E-mail: user1@email.com
 - [x] Senha: Adm123@
 
 ### Dados de login do usuario padrão
-- [x] E-mail: fulano_de_tal@email.com
+- [x] E-mail: user3@email.com
 - [x] Senha: Adm123@
 
 ### Testes
