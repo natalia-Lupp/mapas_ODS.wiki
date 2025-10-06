@@ -1,7 +1,7 @@
 ## A pagina ainda esta em construção podendo sofrer alteraçõea ao decorre do tempo
 
 ## Link para o video:
-para ver o vídeo de descrição sobre a area de autenticação e area Área Restrita [Clique Aqui (ainda não funcional)]
+para ver o vídeo de descrição sobre a area de autenticação e area Área Restrita [Clique Aqui ](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 # Sobre a entrega
 
