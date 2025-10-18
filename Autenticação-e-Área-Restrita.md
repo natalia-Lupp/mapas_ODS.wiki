@@ -1,5 +1,3 @@
-## A pagina ainda esta em construção podendo sofrer alteraçõea ao decorre do tempo
-
 ## Link para o video:
 para ver o vídeo de descrição sobre a area de autenticação e area Área Restrita [Clique Aqui](https://youtu.be/zJ3Y63so77U?si=76ar_okILbsVv5lE)
 
