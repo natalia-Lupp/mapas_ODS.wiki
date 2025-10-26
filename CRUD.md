@@ -16,7 +16,7 @@ Essa entrega é a segunda da parte da quarta entrega  do projeto MapasODS com o 
 - Teste de funcionalidades desenvolvidas
 
 # PRs
-Para visualizar as PRs envolvidas nesta entrega, [ainda em desenvolvimento]
+Para visualizar as PRs envolvidas nesta entrega  [Clique aqui]
 
 ## Dados dos Usuarios
 Foram criados 2 usuarios via populate: administrador(admin) e cliente(client).
