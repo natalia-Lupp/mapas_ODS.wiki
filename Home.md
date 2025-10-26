@@ -17,7 +17,7 @@ O objetivo é atender à **Agenda 2030** dos **ODS (Objetivos de Desenvolvimento
 
 4. 🛡️ [[Autenticação e Área Restrita]]
 
-5. ⚙️ [[CRUD]]
+5. ⚙️ [[CRUD de Predios]]
 
 6. 🔗 [[Relação 1xN]]
 
