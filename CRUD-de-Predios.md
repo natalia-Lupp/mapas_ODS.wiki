@@ -7,16 +7,23 @@ para ver o vídeo de descrição sobre a area de autenticação e area Área Res
 
 Essa entrega é a segunda da parte da quarta entrega  do projeto MapasODS com o destaque para o desenvolvimento de um CRUD do projeto, visando:
 - Desenvolvimeto de um CRUD de uma das funções do projeto de se espera:
-- Criação do predio da instituição contendo andar, banheiro e itens do banheiro
-- Listar predios da instituição
-- Visualizaçã de tabela contendo os dados do predio
-- Atualização dos dados do Predio da instituição
-- Visualização de dados de um unico predio 
-- Exclusão de itens do banheiro
-- Teste de funcionalidades desenvolvidas
+- Criação do predio da instituição contendo inicialmente andar.
+- Formulários dedicados para cada ação.
+- Listar predios da instituição.
+- Visualização de tabela contendo os dados do predio.
+- Atualização dos dados do Predio da instituição.
+- Visualização de dados de um unico predio.
+- Exclusão de predios com soft delete.
+- Teste de funcionalidades desenvolvidas.
+
+Assim como pode se destacar:
+- Performance: Paginação com 10 itens por página padrão.
+- UX: Endpoints específicos para formulários.
+- Validações customizadas.
 
 # PRs
 Para visualizar as PRs envolvidas nesta entrega  [Clique aqui]
+
 
 ## Dados dos Usuarios
 Foram criados 2 usuarios via populate: administrador(admin) e cliente(client).
