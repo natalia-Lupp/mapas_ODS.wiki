@@ -1,11 +1,11 @@
 Ainda em desenvolvimento
 
 ## Link para o video:
-para ver o vídeo de descrição sobre a area de autenticação e area Área Restrita [video eainda em processo de produção]
+para ver o vídeo de descrição sobre a area de autenticação e area Área Restrita [video]
 
 # Sobre a entrega
 
-Essa entrega é a segunda da parte da quarta entrega  do projeto MapasODS com o destaque para o desenvolvimento de um CRUD do projeto, visando:
+Essa entrega é a segunda da parte da quarta entrega do projeto MapasODS com o destaque para o desenvolvimento de um CRUD do projeto, visando:
 - Desenvolvimeto de um CRUD de uma das funções do projeto de se espera:
 - Criação do predio da instituição contendo inicialmente andar.
 - Formulários dedicados para cada ação.
@@ -22,7 +22,7 @@ Assim como pode se destacar:
 - Validações customizadas.
 
 # PRs
-Para visualizar as PRs envolvidas nesta entrega  [Clique aqui]
+Para visualizar a PR desta entrega  [Clique aqui](https://github.com/natalia-Lupp/mapas_ODS/pull/30)
 
 
 ## Dados dos Usuarios
