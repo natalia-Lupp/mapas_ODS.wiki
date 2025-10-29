@@ -1,6 +1,6 @@
 
 ## Link para o video:
-para ver o vídeo de descrição sobre a area de autenticação e area Área Restrita [video]
+para ver o vídeo de descrição sobre o CRUD de predios [video]
 
 # Sobre a entrega
 
