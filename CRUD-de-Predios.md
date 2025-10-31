@@ -1,6 +1,6 @@
 
 ## Link para o video:
-para ver o vídeo de descrição sobre o CRUD de predios [video]
+para ver o vídeo de descrição sobre o CRUD de predios [clique aqui](https://www.youtube.com/watch?v=Q3gfxzmJDMU)
 
 # Sobre a entrega
 
