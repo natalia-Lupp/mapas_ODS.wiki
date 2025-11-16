@@ -21,7 +21,7 @@ Assim como pode se destacar:
 - Fomatos de imagens especificos
 
 # PRs
-Para visualizar a PR desta entrega  [Clique aqui])
+Para visualizar a PR desta entrega  [clique aqui](https://github.com/natalia-Lupp/mapas_ODS/pull/35)
 
 
 ## Dados dos Usuarios
