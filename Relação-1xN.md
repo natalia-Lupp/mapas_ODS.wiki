@@ -1,6 +1,6 @@
 
 ## Link para o video:
-para ver o vídeo de descrição sobre o a entrega de relação de 1XN com imagens [clique aqui](https://github.com/natalia-Lupp/mapas_ODS/pull/35)
+para ver o vídeo de descrição sobre o a entrega de relação de 1XN com imagens [clique aqui](https://www.youtube.com/watch?v=71i4T8_ZpWw)
 
 # Sobre a entrega
 
