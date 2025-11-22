@@ -4,10 +4,10 @@ para ver o vídeo de descrição sobre o a entrega de relação de 1XN com image
 
 # Sobre a entrega
 
-Essa entrega é a terceira parte da quarta entrega do projeto MapasODS com o destaque para a rtelação 1XN do banheiros para predio , assim como uma galeria de imagens um o projeto, visando:
+Essa entrega é a terceira parte da quarta entrega do projeto MapasODS com o destaque para a relação 1XN do banheiros para predio , assim como uma galeria de imagens para complemementar o projeto, visando os pontos:
 
-- Criação de tela que visão seguir o modelo de interação 1XN
-- Um crud simples para a manipulação de banheiros 
+- Criação de tela que visão seguir o modelo de interação 1X N
+- Um CRUD simples para a manipulação de banheiros 
 - Upload de imagens
 - Salvar multiplas imagens com opção de sobrescrita.
 - Cração do nome da imagem via hash
