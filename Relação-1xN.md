@@ -111,4 +111,8 @@ Depois disso derrube o container e suba novamente e usi a função:
 phpinfo()
 ````
 
+Caso de erro de permição você deve dar o seguinte comando
+````
+sudo chown www-data:www-data public/assets/uploads
+````
 
