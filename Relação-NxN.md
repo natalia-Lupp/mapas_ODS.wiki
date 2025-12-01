@@ -16,7 +16,6 @@ Assim como pode se destacar:
 - Performance: Paginação com 10 itens por página padrão.
 - UX: Endpoints específicos para formulários.
 - Validações customizadas.
-- Fomatos de imagens especificos
 
 # PRs
 Para visualizar a PR desta entrega  [clique aqui]()
