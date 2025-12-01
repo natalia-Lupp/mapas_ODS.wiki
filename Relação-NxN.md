@@ -18,7 +18,7 @@ Assim como pode se destacar:
 - Validações customizadas.
 
 # PRs
-Para visualizar a PR desta entrega  [clique aqui]()
+Para visualizar a PR desta entrega  [clique aqui](https://github.com/natalia-Lupp/mapas_ODS/pull/41)
 
 
 ## Dados dos Usuarios
