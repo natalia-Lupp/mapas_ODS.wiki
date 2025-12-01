@@ -72,5 +72,5 @@ Entidade que agrupa os banheiros.
 Esse modelo permite gerenciar tanto os aspectos de **usuários e permissões**, quanto os de **consumo de recursos** nos banheiros, organizados por **prédios e andares**.  
 
 ## Modelo de banco de dados Relacional
-<img width="1348" height="615" alt="image" src="https://github.com/natalia-Lupp/mapas_ODS/blob/@natalia-lupp/feat/38/itemsViews/.github/wiki/assets/mapaODSd_2.1.png?raw=true" />
+<img width="1348" height="615" alt="image" src="https://github.com/natalia-Lupp/mapas_ODS/blob/development/.github/wiki/assets/mapaODSd_2.1.png?raw=true" />
 
