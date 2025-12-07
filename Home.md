@@ -23,9 +23,7 @@ O objetivo é atender à **Agenda 2030** dos **ODS (Objetivos de Desenvolvimento
 
 7. 🔗🔗 [[Relação NxN]]
 
-8. 📤 [[Upload de Imagem]]
+8. 🌐 [[Requisição Ajax]]
 
-9. 🌐 [[Requisição Ajax]]
-
-10. 🤝 [[Mantenedores]]
+9. 🤝 [[Mantenedores]]
     
