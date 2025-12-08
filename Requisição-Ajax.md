@@ -13,7 +13,7 @@ Essa entrega é a quinta parte da quarta entrega do projeto MapasODS com o desta
 
 
 # PRs
-Para visualizar a PR desta entrega  [clique aqui]()
+Para visualizar a PR desta entrega  [clique aqui](https://github.com/natalia-Lupp/mapas_ODS/pull/44)
 
 
 ## Dados dos Usuarios
