@@ -6,8 +6,11 @@ para ver o vídeo de descrição sobre o a entrega de relação de 1XN com image
 
 Essa entrega é a quinta parte da quarta entrega do projeto MapasODS com o destaque para o uso de AJAX ode pode se identificar:
 
-- Passagem de dados rapiadas sem ter que faze requsições constantes ao CRUD.
-- Melhor esttuturação com relaçã o como consumo passado pelo usuario é lidado
+- Melhor estruturação com relação como consumo passado pelo usuario e como é lidado
+- Função para facilitar o carregamento das rotas quando rodado os testes
+- Metodo estadico para limpar cache proveniente de itens que interferiam no testes unitario.
+- Ajax aplicado em telha de visualização de banheiro para buscar dados de consumo mensal.
+
 
 # PRs
 Para visualizar a PR desta entrega  [clique aqui]()
